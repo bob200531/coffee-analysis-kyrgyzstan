@@ -1,0 +1,12 @@
+python models.py
+streamlit run app.py
+streamlit run prediction.py
+streamlit run coffee_forecast.py
+streamlit run algorithm_animation.py
+
+
+git --version
+git init
+git status
+Создадим .gitignore
+git add .

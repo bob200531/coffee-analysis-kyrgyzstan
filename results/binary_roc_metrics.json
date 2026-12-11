@@ -1,0 +1,6 @@
+{
+    "positive_class": "Топ",
+    "negative_class": "Не топ",
+    "top_threshold_reviews": 263.0,
+    "roc_auc": 0.657258064516129
+}

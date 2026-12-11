@@ -1,0 +1,4 @@
+﻿Модель,CV F1-macro
+LogisticRegression,0.4494498791970056
+RandomForestClassifier,0.4104029160111442
+KNeighborsClassifier,0.32328258552795347

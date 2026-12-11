@@ -1,0 +1,58 @@
+{
+    "python_note": "Запускать в том же виртуальном окружении проекта",
+    "pandas": "3.1.1",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "regression_models": [
+        "LinearRegression",
+        "RandomForestRegressor(n_estimators=200, max_depth=None)",
+        "GradientBoostingRegressor(n_estimators=100, learning_rate=0.05)"
+    ],
+    "classification_models": [
+        "LogisticRegression(max_iter=2000)",
+        "RandomForestClassifier(n_estimators=200, class_weight=balanced)",
+        "KNeighborsClassifier(n_neighbors=5)"
+    ],
+    "classification_target": "popularity_class по тертилям Количество отзывов (3 класса)",
+    "binary_classification_target": "Топ / Не топ; верхняя треть по количеству отзывов считается Топ",
+    "binary_roc_auc_file": "binary_roc_metrics.json",
+    "classification_features": [
+        "Широта",
+        "Долгота",
+        "Описание",
+        "Рубрики",
+        "Район",
+        "Тип кофейни",
+        "Есть Instagram"
+    ],
+    "regression_features": [
+        "Широта",
+        "Долгота",
+        "Количество отзывов",
+        "Описание",
+        "Рубрики",
+        "Район",
+        "Тип кофейни",
+        "Есть Instagram"
+    ],
+    "clustering": {
+        "algorithm": "KMeans",
+        "tested_k": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ],
+        "selected_k": 4,
+        "n_init": 10,
+        "silhouette_score": 0.2806694865615788
+    }
+}
