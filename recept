@@ -6,13 +6,20 @@ streamlit run algorithm_animation.py
 
 
 git --version
-git init
-git status
-Создадим .gitignore
-git add .
-git commit -m "Initial commit: Streamlit coffee analysis"
+git init Создать локальный репозиторий
+git status Проверить, что добавлено:
+Создадим .gitignore Этот файл сообщает Git, какие файлы и папки не нужно добавлять в репозиторий
+git add . Добавить файлы проекта в Git
+git commit -m "Initial commit: Streamlit coffee analysis" Что делает: сохраняет подготовленные изменения в локальной истории Git.
 git config --global user.name "bob200531"
 git config --global user.email "gnatawa44@gmail.com"
+git config --global --list Проверить настройки
 git diff -- recept
 git remote add origin
 git push.
+Подключение выполняется командой:
+git remote add origin https://github.com/ТВОЙ_ЛОГИН/coffee-analysis-kyrgyzstan.git
+- remote — работа с удалёнными репозиториями.
+- add — добавить новый удалённый репозиторий.
+- origin — условное имя удалённого репозитория.
+- URL — адрес твоего репозитория на GitHub.
