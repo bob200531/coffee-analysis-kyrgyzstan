@@ -10,3 +10,7 @@ git init
 git status
 Создадим .gitignore
 git add .
+git commit -m "Initial commit: Streamlit coffee analysis"
+git config --global user.name "bob200531"
+git config --global user.email "gnatawa44@gmail.com"
+git diff -- recept
