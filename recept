@@ -14,3 +14,5 @@ git commit -m "Initial commit: Streamlit coffee analysis"
 git config --global user.name "bob200531"
 git config --global user.email "gnatawa44@gmail.com"
 git diff -- recept
+git remote add origin
+git push.
